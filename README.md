@@ -12,7 +12,7 @@
 
 ###
 
-<p align="left">I'm a student <br><br>- 📚 I'm currently learning DSA<br>- ⚡ In my free time I do everything</p>
+<p align="left">I'm a student <br><br>- 📚 Completing my B.Tech in Computer Science<br>- ⚡ In my free time I do everything</p>
 
 ###
 
